@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Valentine 🌹</title>
+<style>
+    body{
+        margin:0;
+        padding:0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg,#ff4e8a,#ff9a9e);
+        color:white;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        text-align:center;
+    }
+    .card{
+        background: rgba(0,0,0,0.55);
+        padding:30px;
+        border-radius:20px;
+        max-width:650px;
+        box-shadow:0 0 30px rgba(0,0,0,0.4);
+        animation: fadeIn 2s ease-in-out;
+    }
+    h1{
+        font-size:30px;
+        margin-bottom:20px;
+    }
+    p{
+        font-size:18px;
+        line-height:1.7;
+    }
+    h2{
+        margin-top:25px;
+    }
+    @keyframes fadeIn{
+        from{opacity:0; transform: translateY(30px);}
+        to{opacity:1; transform: translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>To My HoneyBee, Melissa Nashe Moyo 💖</h1>
+
+    <p>
+        My Mai Daniella Nashe Taru… my soft landing… my peace.
+        Even though miles separate us today, my heart has never felt closer to you.
+    </p>
+
+    <p>
+        I see the way you love. The way you take care of your younger siblings,
+        the way you care for little Mufaro, and the way your heart is always full of kindness.
+        That is one of the many reasons I admire you deeply.
+    </p>
+
+    <p>
+        You are not just my girlfriend… you are my comfort, my calm,
+        the place my heart runs to when the world becomes too loud.
+    </p>
+
+    <p>
+        So I decided to let this message travel across the distance to find you
+        and ask you in a way you will never forget…
+    </p>
+
+    <p style="font-size:20px; font-weight:bold;">
+        Will you be my Valentine, today and in every heartbeat that follows? ❤️
+    </p>
+
+    <h2>Forever yours,<br>Danny Taru 🌹</h2>
+</div>
+
+</body>
+</html>
